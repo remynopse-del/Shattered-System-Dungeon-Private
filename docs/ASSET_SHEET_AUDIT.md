@@ -54,4 +54,4 @@ The 8×6 main sheets require visual inspection to map rows and columns to direct
 
 ## Import tool validation
 
-`tools/sprite_import/import_sprites.py` was syntax-checked and exercised with a generated three-frame test ZIP. The test confirmed ordered frame extraction and pixel preservation. It has not yet been run against the licensed character packs to produce distributable game assets.
+The configured importer was run locally against the supplied character archives. All 28 dedicated animation strips (186 frames) were imported and normalized; alpha-bound checks confirmed that no visible pixels were clipped. The four 10×8/8×6 master sheets are now included as reference imports in the configuration; their direction/pose semantics remain unassigned. These local imports are not distributable asset packs and are not committed to Git.
