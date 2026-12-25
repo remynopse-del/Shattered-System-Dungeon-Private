@@ -1,6 +1,6 @@
 # Character animation mapping
 
-This milestone adds `character_sheets.config.json`, an explicit import configuration for the named animation strips in the two character archives.
+This milestone adds `character_sheets.config.json`, an explicit import configuration for all 28 named animation strips and all four master reference sheets in the two character archives.
 
 ## Imported animation strips
 
@@ -21,7 +21,7 @@ The dedicated animation strips are imported as named animations with row-major f
 
 ## Validation
 
-The configuration's 28 source paths were checked against the original ZIP members. Every image exists, dimensions divide evenly by its declared 96×96 or 100×100 frame size, and the resulting frame counts match the declared columns. This validates archive paths and geometry; it does not yet run the repository importer or prove in-game playback.
+The configuration's 32 source paths (28 dedicated animation strips and 4 master sheets) were checked against the original ZIP members. Every image exists, dimensions divide evenly by its declared 96×96 or 100×100 frame size, and the resulting frame counts match the declared columns. This validates archive paths and geometry; it does not yet run the repository importer or prove in-game playback.
 
 ## Licensing boundary
 
@@ -40,3 +40,10 @@ The source cells contain large transparent borders. The engine-ready sheets are 
 | Blood Monster_A | 100×100 | 46×30 | (50, 57) | (13, 27) |
 
 The fixed source/output anchors were calculated across all 28 dedicated animation strips. This preserves each frame's position relative to its source anchor, rather than centering each frame independently. The main multi-row overview sheets remain excluded until direction semantics are confirmed.
+
+
+## Runtime animation coverage
+
+The runtime staging list now includes every dedicated animation strip: 8 each for Human Soldier and Slime, and 6 each for Demon_A and Blood Monster_A. This is 28 runtime strips total. The four master sheets are also imported into the local audit output, but are not staged into the APK until their row semantics and direction mapping are confirmed.
+
+The sprite adapters expose alternate attack, block, hurt, and jump/fall presentation hooks where the source art supplies them. These hooks only play animations. PROJECT SYSTEM combat results, hit checks, damage, statuses, rewards, and progression remain authoritative and independent of animation playback.
