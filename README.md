@@ -11,8 +11,9 @@ Private workspace for development metadata, original project tools, approved pro
 ## Repository layout
 
 - `docs/ASSET_PIPELINE.md` — asset licensing, intake, animation and integration rules.
-- `assets/manifest/` — metadata for approved assets; not a dump of source asset packs.
-- `tools/sprite_import/` — requirements for reproducible sprite import tooling.
+- `docs/ASSET_SHEET_AUDIT.md` — inspected source-sheet dimensions and frame counts.
+- `assets/manifest/` — source metadata and restrictions; not a dump of source asset packs.
+- `tools/sprite_import/` — configured ZIP sprite-sheet importer, example configuration, and tests.
 
 ## Asset licensing
 
@@ -20,4 +21,4 @@ Do not upload original third-party asset archives or extracted files unless thei
 
 ## Development status
 
-The initial asset pipeline foundation is documentation-only. Character and effect binaries have not been imported, the game has not yet been changed by this repository, and no APK has been built.
+The first importer implementation is in place and has passed a synthetic ZIP extraction test. The source character sheets have been audited for dimensions and frame counts. No third-party image binaries have been committed, no game source has yet been changed by this repository, and no APK has been built.
