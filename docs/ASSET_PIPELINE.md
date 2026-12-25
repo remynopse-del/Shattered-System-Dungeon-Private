@@ -9,7 +9,7 @@ This repository is the private development workspace for Shattered System Dungeo
 - Do not commit the original third-party ZIP archives.
 - Do not commit extracted third-party sprites or effects unless the specific asset licence clearly permits that storage and the intended distribution.
 - A private repository does not change an asset licence.
-- Keep source attribution, licence URL, pack version, and the exact permitted-use notes with every asset entry.
+- Keep source attribution, licence URL, pack version, and exact permitted-use notes with every asset entry.
 - Import only files explicitly identified as free/permitted by the pack documentation. Do not infer that an asset is free from its filename.
 - Never upload paid-only items, standalone asset packs, or files whose permission is unclear.
 - Before shipping an APK, review every bundled asset's licence and include required attribution in the game's credits/about screen and notices.
@@ -18,12 +18,12 @@ This repository is the private development workspace for Shattered System Dungeo
 
 | Character | Source pack | Intended use | Status |
 |---|---|---|---|
-| Human Soldier | FreeCharacters Animations Asset Pack | Player/NPC animation prototype | Awaiting compliant local import |
-| Slime | FreeCharacters Animations Asset Pack | Early enemy animation prototype | Awaiting compliant local import |
-| Demon_A | Tiny RPG Character Asset Pack 02 | Enemy animation prototype | Awaiting compliant local import |
-| Blood Monster_A | Tiny RPG Character Asset Pack 02 | Enemy animation prototype | Awaiting compliant local import |
+| Human Soldier Sword & Shield | FreeCharacters Animations Asset Pack | Player/NPC animation prototype | Sheet geometry audited; ready for explicit import config |
+| Monster Slime | FreeCharacters Animations Asset Pack | Early enemy animation prototype | Sheet geometry audited; ready for explicit import config |
+| Demon_A | Tiny RPG Character Asset Pack 02 | Enemy animation prototype | Sheet geometry audited; ready for explicit import config |
+| Blood Monster_A | Tiny RPG Character Asset Pack 02 | Enemy animation prototype | Sheet geometry audited; ready for explicit import config |
 
-The source packs are not stored in this repository. The table records project planning only.
+The source packs remain in the user's original email/local storage. No third-party source images are committed to this repository.
 
 ## Animation import requirements
 
@@ -46,7 +46,11 @@ The source packs are not stored in this repository. The table records project pl
 - `spell_poison_001`
 - `lightning_burst_001`
 
-The effects pack guide specifies 15 FPS (about 66.7 ms per frame). Actual effect selection and timing must be checked against the individual free-entry documentation. Gameplay results are determined by PROJECT SYSTEM rules, not by the visual effect.
+The effects pack guide specifies 15 FPS (about 66.7 ms/frame). The free asset list explicitly includes the planned attack, spell, and lightning entries. Import only entries marked `[Free]`; gameplay outcomes are determined by PROJECT SYSTEM rules, not by the visual effect.
+
+## Import tool
+
+Use `tools/sprite_import/import_sprites.py` with a per-sheet JSON configuration. The tool reads the original ZIP without modifying it, validates configured cell geometry, exports frames in row-major order, and writes an import report with source hashes and frame counts. It currently does not infer direction labels, normalize anchors, resize frames, or decide licence permissions; those remain explicit review steps.
 
 ## Engine integration target
 
@@ -54,4 +58,4 @@ The current game is a Java/LibGDX Shattered Pixel Dungeon fork. The eventual int
 
 ## Current milestone boundary
 
-This repository currently contains planning and intake documentation only. No third-party image binaries have been copied here, no game source has been modified from this repository, and no APK has been produced.
+The importer source, example configuration, geometry audit, and synthetic test are committed on the documentation feature branch. No third-party image binaries have been committed, no game source has yet been changed by this repository, and no APK has been produced.
