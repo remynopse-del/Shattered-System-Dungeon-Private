@@ -84,6 +84,10 @@ def import_archive(archive_path: Path, config_path: Path, output_dir: Path) -> d
             frame_count = 0
             target = output_dir / asset_id / animation
             target.mkdir(parents=True, exist_ok=True)
+            # Keep the full animation strip as a single engine-ready texture.
+            # Individual frame PNGs remain useful for inspection and tooling.
+            engine_sheet = target / "sheet.png"
+            image.save(engine_sheet, optimize=True)
             for row in range(rows):
                 for column in range(columns):
                     frame = image.crop(
@@ -104,6 +108,7 @@ def import_archive(archive_path: Path, config_path: Path, output_dir: Path) -> d
                 "frame_count": frame_count,
                 "order": "row-major, left-to-right then top-to-bottom",
                 "output_directory": str(Path(asset_id) / animation),
+                "engine_sheet": str(Path(asset_id) / animation / "sheet.png"),
             })
 
     (output_dir / "import-report.json").write_text(
