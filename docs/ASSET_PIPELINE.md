@@ -38,7 +38,7 @@ The source packs remain in the user's original email/local storage. No third-par
 
 ## Import tool
 
-Use `tools/sprite_import/import_sprites.py` with a per-sheet JSON configuration. The tool reads the original ZIP without modifying it, validates configured cell geometry, exports frames in row-major order, and writes an import report with source hashes and frame counts. It currently does not infer direction labels, normalize anchors, resize frames, or decide licence permissions; those remain explicit review steps.
+Use `tools/sprite_import/import_sprites.py` with `character_sheets.config.json`. It imports 28 dedicated animation strips and four master reference sheets, validates configured cell geometry, exports frames in row-major order, and writes an import report with source hashes and frame counts. The four master sheets remain audit-only until their direction/pose row mapping is confirmed.
 
 ## Engine integration target
 
