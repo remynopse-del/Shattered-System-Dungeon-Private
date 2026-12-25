@@ -15,13 +15,13 @@ All entries use the no-shadow source variants. The game renderer should own the 
 
 ## Direction handling
 
-The multi-row overview sheets are deliberately not included in the importer config yet. Their row/column semantics have not been authoritatively established. Do not label their rows as north/east/south/west or diagonals based only on dimensions or a tiny contact sheet.
+The four multi-row master sheets are included in the importer config as master_layout reference imports. They are preserved and split for visual inspection, but their row/column semantics have not been authoritatively established. Do not label their rows as north/east/south/west or diagonals based only on dimensions or a tiny contact sheet.
 
 The dedicated animation strips are imported as named animations with row-major frame order. Directional support remains unresolved until the original sheet documentation or a sufficiently clear visual inspection confirms the mapping.
 
 ## Validation
 
-The configuration's 32 source paths (28 dedicated animation strips and 4 master sheets) were checked against the original ZIP members. Every image exists, dimensions divide evenly by its declared 96×96 or 100×100 frame size, and the resulting frame counts match the declared columns. This validates archive paths and geometry; it does not yet run the repository importer or prove in-game playback.
+The configuration's 32 source paths (28 dedicated animation strips and 4 master sheets) were checked against the original ZIP members. Every image exists, dimensions divide evenly by its declared 96×96 or 100×100 frame size, and the resulting frame counts match the declared columns. The 28 dedicated strips were imported and baseline-normalized locally; the four master sheets are retained as reference imports only. This does not prove in-game playback.
 
 ## Licensing boundary
 
@@ -39,7 +39,7 @@ The source cells contain large transparent borders. The engine-ready sheets are 
 | Demon_A | 100×100 | 52×29 | (50, 58) | (22, 25) |
 | Blood Monster_A | 100×100 | 46×30 | (50, 57) | (13, 27) |
 
-The fixed source/output anchors were calculated across all 28 dedicated animation strips. This preserves each frame's position relative to its source anchor, rather than centering each frame independently. The main multi-row overview sheets remain excluded until direction semantics are confirmed.
+The fixed source/output anchors were calculated across all 28 dedicated animation strips. This preserves each frame's position relative to its source anchor, rather than centering each frame independently. The master sheets are retained as audit-only references until direction semantics are confirmed.
 
 
 ## Runtime animation coverage
