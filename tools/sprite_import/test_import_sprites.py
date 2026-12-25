@@ -70,7 +70,8 @@ class SpriteImporterTests(unittest.TestCase):
                     "source_anchor_y": 80,
                     "anchor_x": 10,
                     "anchor_y": 18
-                }
+                },
+                "fps": 15
             }]}), encoding="utf-8")
 
             report = import_archive(archive_path, config_path, root / "out")
@@ -79,6 +80,7 @@ class SpriteImporterTests(unittest.TestCase):
             self.assertEqual(engine_sheet.getpixel((10, 18)), (255, 0, 0, 255))
             self.assertEqual(engine_sheet.getpixel((30, 18)), (0, 255, 0, 255))
             self.assertEqual(report["sheets"][0]["engine_frame_dimensions"], [20, 20])
+            self.assertEqual(report["sheets"][0]["fps"], 15)
             self.assertEqual(Image.open(root / "out/test_sprite/idle/source-sheet.png").size, (200, 100))
 
     def test_rejects_parent_traversal(self):
