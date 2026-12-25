@@ -19,6 +19,7 @@ Start from `config.example.json`. Every sheet entry must explicitly state:
 - exact `archive_path` inside the ZIP
 - `frame_width` and `frame_height`
 - optional expected `columns` and `rows`
+- optional `fps` and per-entry `normalization` anchor settings
 
 The tool validates that image dimensions divide evenly by the configured cell size and checks optional row/column expectations. Optional per-entry `normalization` settings crop transparent margins into a fixed-size output cell while preserving a configured source anchor (usually the feet/baseline). It writes:
 
