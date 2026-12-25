@@ -81,20 +81,47 @@ def import_archive(archive_path: Path, config_path: Path, output_dir: Path) -> d
             if expected_rows is not None and int(expected_rows) != rows:
                 raise ValueError(f"{source}: expected {expected_rows} rows, found {rows}")
 
+            normalization = entry.get("normalization")
+            if normalization:
+                nfw = int(normalization["frame_width"])
+                nfh = int(normalization["frame_height"])
+                source_anchor_x = int(normalization["source_anchor_x"])
+                source_anchor_y = int(normalization["source_anchor_y"])
+                anchor_x = int(normalization["anchor_x"])
+                anchor_y = int(normalization["anchor_y"])
+                if nfw <= 0 or nfh <= 0:
+                    raise ValueError(f"Invalid normalized frame size for {asset_id}/{animation}")
+                if not (0 <= anchor_x < nfw and 0 <= anchor_y < nfh):
+                    raise ValueError(f"Normalized anchor is outside the output frame for {asset_id}/{animation}")
+                if not (0 <= source_anchor_x < fw and 0 <= source_anchor_y < fh):
+                    raise ValueError(f"Source anchor is outside the source frame for {asset_id}/{animation}")
+            else:
+                nfw, nfh = fw, fh
+                source_anchor_x = source_anchor_y = anchor_x = anchor_y = None
+
             frame_count = 0
             target = output_dir / asset_id / animation
             target.mkdir(parents=True, exist_ok=True)
-            # Keep the full animation strip as a single engine-ready texture.
-            # Individual frame PNGs remain useful for inspection and tooling.
-            engine_sheet = target / "sheet.png"
-            image.save(engine_sheet, optimize=True)
+            # Preserve the source strip for audit; sheet.png is the engine-ready strip.
+            image.save(target / "source-sheet.png", optimize=True)
+            engine_image = Image.new("RGBA", (columns * nfw, rows * nfh), (0, 0, 0, 0))
             for row in range(rows):
                 for column in range(columns):
-                    frame = image.crop(
+                    source_frame = image.crop(
                         (column * fw, row * fh, (column + 1) * fw, (row + 1) * fh)
                     )
+                    if normalization:
+                        frame = Image.new("RGBA", (nfw, nfh), (0, 0, 0, 0))
+                        frame.alpha_composite(
+                            source_frame,
+                            (anchor_x - source_anchor_x, anchor_y - source_anchor_y),
+                        )
+                    else:
+                        frame = source_frame
+                    engine_image.alpha_composite(frame, (column * nfw, row * nfh))
                     frame.save(target / f"{frame_count:04d}.png", optimize=True)
                     frame_count += 1
+            engine_image.save(target / "sheet.png", optimize=True)
 
             report["sheets"].append({
                 "asset_id": asset_id,
@@ -103,6 +130,8 @@ def import_archive(archive_path: Path, config_path: Path, output_dir: Path) -> d
                 "source_sha256": sha256(raw),
                 "source_dimensions": [width, height],
                 "frame_dimensions": [fw, fh],
+                "engine_frame_dimensions": [nfw, nfh],
+                "engine_anchor": ([anchor_x, anchor_y] if normalization else None),
                 "columns": columns,
                 "rows": rows,
                 "frame_count": frame_count,
