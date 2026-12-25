@@ -81,6 +81,10 @@ def import_archive(archive_path: Path, config_path: Path, output_dir: Path) -> d
             if expected_rows is not None and int(expected_rows) != rows:
                 raise ValueError(f"{source}: expected {expected_rows} rows, found {rows}")
 
+            fps = entry.get("fps")
+            if fps is not None and int(fps) <= 0:
+                raise ValueError(f"FPS must be positive for {asset_id}/{animation}")
+
             normalization = entry.get("normalization")
             if normalization:
                 nfw = int(normalization["frame_width"])
@@ -132,6 +136,7 @@ def import_archive(archive_path: Path, config_path: Path, output_dir: Path) -> d
                 "frame_dimensions": [fw, fh],
                 "engine_frame_dimensions": [nfw, nfh],
                 "engine_anchor": ([anchor_x, anchor_y] if normalization else None),
+                "fps": (int(fps) if fps is not None else None),
                 "columns": columns,
                 "rows": rows,
                 "frame_count": frame_count,
