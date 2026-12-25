@@ -50,3 +50,13 @@ python stage_for_game.py /path/to/import-output /path/to/shattered-pixel-dungeon
 ```
 
 Check the destination list first with `--dry-run`. The helper copies only the 16 animation strips currently referenced by the four prototype sprite classes into `core/src/main/assets/sprites/system/`. It does not commit or upload them. Keep the staged binary files local and follow each source pack's licence and attribution terms.
+
+## Stage free effects into a local game checkout
+
+After importing the selected free effect strips, run:
+
+```bash
+python stage_effects_for_game.py /path/to/effect-import-output /path/to/shattered-pixel-dungeon
+```
+
+Use `--dry-run` first. The helper copies only the seven allowlisted small-variant effect sheets into `core/src/main/assets/effects/system/`. It does not copy large variants, paid-only entries, or any standalone archive. These files remain local build inputs.
