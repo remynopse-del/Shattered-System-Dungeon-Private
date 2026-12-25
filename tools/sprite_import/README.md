@@ -1,6 +1,6 @@
 # Sprite import tooling
 
-The configured importer splits sprite sheets stored inside ZIP archives into individual transparent PNG frames. It reads the original archive in place and never edits or re-packs it.
+The configured importer reads sprite sheets from the original ZIP archives and exports both individual transparent PNG frames and an engine-ready copy of each full animation strip. It does not modify or re-pack the original archive.
 
 ## Requirements
 
@@ -20,7 +20,13 @@ Start from `config.example.json`. Every sheet entry must explicitly state:
 - `frame_width` and `frame_height`
 - optional expected `columns` and `rows`
 
-The tool validates that image dimensions divide evenly by the configured cell size and checks optional row/column expectations. Frames are exported in row-major order as zero-padded PNG filenames. An `import-report.json` records archive and source hashes, dimensions, frame counts, ordering, and output paths.
+The tool validates that image dimensions divide evenly by the configured cell size and checks optional row/column expectations. It writes:
+
+- `<asset_id>/<animation>/sheet.png` — complete animation strip, preserving its original frame grid; this is the texture intended for the LibGDX/Noosa renderer.
+- `<asset_id>/<animation>/0000.png`, etc. — individual row-major frames for inspection and later processing.
+- `import-report.json` — archive/source hashes, dimensions, frame counts, ordering, and output paths.
+
+The engine sheet is a local build input. Do not commit it to GitHub unless the exact asset licence and repository visibility permit that use.
 
 ## Current limitations
 
