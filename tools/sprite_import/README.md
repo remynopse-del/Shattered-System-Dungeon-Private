@@ -16,7 +16,7 @@ python import_sprites.py /path/to/source-pack.zip config.json /path/to/output
 Start from `config.example.json`. Every sheet entry must explicitly state:
 
 - stable `asset_id` and `animation` names
-- exact `archive_path) inside the ZIP
+- exact `archive_path` inside the ZIP
 - `frame_width` and `frame_height`
 - optional expected `columns` and `rows`
 
