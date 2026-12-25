@@ -9,6 +9,10 @@
 
 Do not copy HWFWM characters, prose, named factions, named abilities, or exact lore. Build original creatures and setting details. Where PROJECT SYSTEM does not yet define a mechanic or catalogue entry, mark it unresolved rather than inventing a canon rule.
 
+## Current PROJECT SYSTEM implementation boundary
+
+The current Python simulation kernel (engine 0.1.0, ruleset project-system-core v1) defines attributes from 0 to 100, 100 XP per level, a level cap of 100, deterministic seeded skill checks and combat rolls, skill-unlock prerequisites, inventory stack validation, quest state transitions, and replay-verifiable event history. These are the implemented foundations to preserve. The full bestiary, monster rank catalogue, race/class definitions, ability and spell catalogues, status-effect rules, loot tables, faction relationships, and creature-specific stats are not yet authoritative in this kernel. Do not fill those gaps by assuming HWFWM mechanics are already part of PROJECT SYSTEM.
+
 ## Initial visual-to-world assignments
 
 | Supplied art | Proposed role | Behaviour direction | Still unresolved |
