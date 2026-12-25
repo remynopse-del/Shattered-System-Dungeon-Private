@@ -38,3 +38,13 @@ The engine sheet is a local build input. Do not commit it to GitHub unless the e
 ## Safety
 
 The importer rejects archive paths containing parent traversal and validates output folder names. Keep the source ZIPs in their original permitted storage. Only import assets whose licence and intended use have been reviewed.
+
+## Stage into a local game checkout
+
+After importing all four character archives, use the staging helper from this directory:
+
+```bash
+python stage_for_game.py /path/to/import-output /path/to/shattered-pixel-dungeon
+```
+
+Check the destination list first with `--dry-run`. The helper copies only the 16 animation strips currently referenced by the four prototype sprite classes into `core/src/main/assets/sprites/system/`. It does not commit or upload them. Keep the staged binary files local and follow each source pack's licence and attribution terms.
