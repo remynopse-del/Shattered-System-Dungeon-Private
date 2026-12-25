@@ -18,10 +18,10 @@ This repository is the private development workspace for Shattered System Dungeo
 
 | Character | Source pack | Intended use | Status |
 |---|---|---|---|
-| Human Soldier Sword & Shield | FreeCharacters Animations Asset Pack | Player/NPC animation prototype | Sheet geometry audited; ready for explicit import config |
-| Monster Slime | FreeCharacters Animations Asset Pack | Early enemy animation prototype | Sheet geometry audited; ready for explicit import config |
-| Demon_A | Tiny RPG Character Asset Pack 02 | Enemy animation prototype | Sheet geometry audited; ready for explicit import config |
-| Blood Monster_A | Tiny RPG Character Asset Pack 02 | Enemy animation prototype | Sheet geometry audited; ready for explicit import config |
+| Human Soldier Sword & Shield | FreeCharacters Animations Asset Pack | Guard, mercenary, adventurer or ally NPC prototype | All 8 animation strips configured |
+| Monster Slime | FreeCharacters Animations Asset Pack | Early-floor ooze / ecosystem creature | All 8 animation strips configured |
+| Demon_A | Tiny RPG Character Asset Pack 02 | Demon-type hostile archetype; intelligence/faction status unresolved | All 6 animation strips configured |
+| Blood Monster_A | Tiny RPG Character Asset Pack 02 | Blood-affinity predator archetype; powers unresolved | All 6 animation strips configured |
 
 The source packs remain in the user's original email/local storage. No third-party source images are committed to this repository.
 
@@ -36,18 +36,6 @@ The source packs remain in the user's original email/local storage. No third-par
 7. Keep visual animation separate from gameplay timing: frame playback must never decide hit success, damage, status duration, or progression.
 8. Record source dimensions, cell dimensions, frame count, frame duration, anchor, and import settings in the manifest.
 
-## Planned effect IDs
-
-- `attack_slash_001`
-- `attack_claw_001`
-- `spell_heal_001`
-- `spell_attack_up_001`
-- `spell_haste_001`
-- `spell_poison_001`
-- `lightning_burst_001`
-
-The effects pack guide specifies 15 FPS (about 66.7 ms/frame). The free asset list explicitly includes the planned attack, spell, and lightning entries. Import only entries marked `[Free]`; gameplay outcomes are determined by PROJECT SYSTEM rules, not by the visual effect.
-
 ## Import tool
 
 Use `tools/sprite_import/import_sprites.py` with a per-sheet JSON configuration. The tool reads the original ZIP without modifying it, validates configured cell geometry, exports frames in row-major order, and writes an import report with source hashes and frame counts. It currently does not infer direction labels, normalize anchors, resize frames, or decide licence permissions; those remain explicit review steps.
@@ -58,4 +46,4 @@ The current game is a Java/LibGDX Shattered Pixel Dungeon fork. The eventual int
 
 ## Current milestone boundary
 
-The importer source, example configuration, geometry audit, and synthetic test are committed on the documentation feature branch. No third-party image binaries have been committed, no game source has yet been changed by this repository, and no APK has been produced.
+The importer, 32-sheet character configuration (28 dedicated animations plus four master reference sheets), and local staging/test tools are committed on the documentation feature branch. No third-party image binaries have been committed, no APK has been produced.
