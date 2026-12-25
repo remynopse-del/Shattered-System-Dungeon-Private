@@ -33,7 +33,7 @@ The engine sheet is a local build input. Do not commit it to GitHub unless the e
 ## Current limitations
 
 - Does not infer animation names or map multi-row sheets to directions.
-- Does not resize, trim, pad, or normalize character anchors.
+- Character anchors are normalized only when explicit per-sheet settings are supplied.
 - Does not determine whether an asset is licensed for use; check the manifest and source licence before importing.
 - Does not write extracted third-party binaries back to GitHub.
 
@@ -49,14 +49,5 @@ After importing all four character archives, use the staging helper from this di
 python stage_for_game.py /path/to/import-output /path/to/shattered-pixel-dungeon
 ```
 
-Check the destination list first with `--dry-run`. The helper copies only the 16 animation strips currently referenced by the four prototype sprite classes into `core/src/main/assets/sprites/system/`. It does not commit or upload them. Keep the staged binary files local and follow each source pack's licence and attribution terms.
+Check the destination list first with `--dry-run`. The helper copies all 28 dedicated animation strips for the four supplied characters by the four prototype sprite classes into `core/src/main/assets/sprites/system/`. It does not commit or upload them. Keep the staged binary files local and follow each source pack's licence and attribution terms.
 
-## Stage free effects into a local game checkout
-
-After importing the selected free effect strips, run:
-
-```bash
-python stage_effects_for_game.py /path/to/effect-import-output /path/to/shattered-pixel-dungeon
-```
-
-Use `--dry-run` first. The helper copies only the seven allowlisted small-variant effect sheets into `core/src/main/assets/effects/system/`. It does not copy large variants, paid-only entries, or any standalone archive. These files remain local build inputs.
