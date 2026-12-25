@@ -47,8 +47,8 @@ class SpriteImporterTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             sheet = Image.new("RGBA", (200, 100), (0, 0, 0, 0))
-            sheet.putpixel((48, 58), (255, 0, 0, 255))
-            sheet.putpixel((148, 58), (0, 255, 0, 255))
+            sheet.putpixel((50, 80), (255, 0, 0, 255))
+            sheet.putpixel((150, 80), (0, 255, 0, 255))
             source = root / "sheet.png"
             sheet.save(source)
             archive_path = root / "source.zip"
@@ -76,8 +76,8 @@ class SpriteImporterTests(unittest.TestCase):
             report = import_archive(archive_path, config_path, root / "out")
             engine_sheet = Image.open(root / "out/test_sprite/idle/sheet.png")
             self.assertEqual(engine_sheet.size, (40, 20))
-            self.assertEqual(engine_sheet.getpixel((8, 0)), (255, 0, 0, 255))
-            self.assertEqual(engine_sheet.getpixel((28, 0)), (0, 255, 0, 255))
+            self.assertEqual(engine_sheet.getpixel((10, 18)), (255, 0, 0, 255))
+            self.assertEqual(engine_sheet.getpixel((30, 18)), (0, 255, 0, 255))
             self.assertEqual(report["sheets"][0]["engine_frame_dimensions"], [20, 20])
             self.assertEqual(Image.open(root / "out/test_sprite/idle/source-sheet.png").size, (200, 100))
 
