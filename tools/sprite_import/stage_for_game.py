@@ -11,10 +11,10 @@ import shutil
 from pathlib import Path
 
 ALLOWED = {
-    "monster_slime": {"idle", "walk", "attack1", "death"},
-    "demon_a": {"idle", "walk", "attack01", "death"},
-    "blood_monster_a": {"idle", "walk", "attack01", "death"},
-    "human_soldier": {"idle", "walk", "attack1", "death"},
+    "monster_slime": {"idle", "walk", "attack1", "attack2", "block", "hurt", "jump_fall", "death"},
+    "demon_a": {"idle", "walk", "attack01", "attack02", "hurt", "death"},
+    "blood_monster_a": {"idle", "walk", "attack01", "attack02", "hurt", "death"},
+    "human_soldier": {"idle", "walk", "attack1", "attack2", "block", "hurt", "jump_fall", "death"},
 }
 
 
