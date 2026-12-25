@@ -12,6 +12,8 @@ Private workspace for development metadata, original project tools, approved pro
 
 - `docs/ASSET_PIPELINE.md` — asset licensing, intake, animation and integration rules.
 - `docs/ASSET_SHEET_AUDIT.md` — inspected source-sheet dimensions and frame counts.
+- `docs/CHARACTER_ANIMATION_MAPPING.md` — all 28 character animations and four master-sheet references.
+- `docs/CHARACTER_ROLES_SYSTEM_GUIDE.md` — PROJECT SYSTEM-first role mapping with HWFWM as thematic inspiration.
 - `assets/manifest/` — source metadata and restrictions; not a dump of source asset packs.
 - `tools/sprite_import/` — configured ZIP sprite-sheet importer, complete character configuration, local staging helper, and tests.
 
