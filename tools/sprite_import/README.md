@@ -20,9 +20,10 @@ Start from `config.example.json`. Every sheet entry must explicitly state:
 - `frame_width` and `frame_height`
 - optional expected `columns` and `rows`
 
-The tool validates that image dimensions divide evenly by the configured cell size and checks optional row/column expectations. It writes:
+The tool validates that image dimensions divide evenly by the configured cell size and checks optional row/column expectations. Optional per-entry `normalization` settings crop transparent margins into a fixed-size output cell while preserving a configured source anchor (usually the feet/baseline). It writes:
 
-- `<asset_id>/<animation>/sheet.png` — complete animation strip, preserving its original frame grid; this is the texture intended for the LibGDX/Noosa renderer.
+- `<asset_id>/<animation>/source-sheet.png` — original source strip preserved for audit.
+- `<asset_id>/<animation>/sheet.png` — engine-ready animation strip. If normalization is configured, frames are cropped and aligned to the declared anchor; otherwise source geometry is preserved.
 - `<asset_id>/<animation>/0000.png`, etc. — individual row-major frames for inspection and later processing.
 - `import-report.json` — archive/source hashes, dimensions, frame counts, ordering, and output paths.
 
