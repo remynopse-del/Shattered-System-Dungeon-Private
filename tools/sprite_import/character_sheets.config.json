@@ -475,6 +475,42 @@
         "anchor_x": 13,
         "anchor_y": 27
       }
+    },
+    {
+      "asset_id": "human_soldier_reference",
+      "animation": "master_layout",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 8
+    },
+    {
+      "asset_id": "monster_slime_reference",
+      "animation": "master_layout",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 8
+    },
+    {
+      "asset_id": "demon_a_reference",
+      "animation": "master_layout",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 6
+    },
+    {
+      "asset_id": "blood_monster_a_reference",
+      "animation": "master_layout",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 6
     }
   ]
 }
