@@ -39,6 +39,9 @@ class SpriteImporterTests(unittest.TestCase):
             self.assertEqual(report["sheets"][0]["frame_count"], 3)
             frame = Image.open(root / "out/test_sprite/idle/0001.png")
             self.assertEqual(frame.getpixel((50, 50)), colours[1])
+            engine_sheet = Image.open(root / "out/test_sprite/idle/sheet.png")
+            self.assertEqual(engine_sheet.size, (300, 100))
+            self.assertEqual(engine_sheet.getpixel((150, 50)), colours[1])
 
     def test_rejects_parent_traversal(self):
         with self.assertRaises(ValueError):
