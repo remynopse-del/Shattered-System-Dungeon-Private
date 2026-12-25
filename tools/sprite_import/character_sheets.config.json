@@ -7,7 +7,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -16,7 +24,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -25,7 +41,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -34,7 +58,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 10,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -43,7 +75,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 4,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -52,7 +92,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -61,7 +109,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "human_soldier",
@@ -70,7 +126,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -79,7 +143,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -88,7 +160,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -97,7 +177,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -106,7 +194,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 10,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -115,7 +211,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 4,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -124,7 +228,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -133,7 +245,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "monster_slime",
@@ -142,7 +262,15 @@
       "frame_width": 96,
       "frame_height": 96,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
     },
     {
       "asset_id": "demon_a",
@@ -151,7 +279,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 7,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
     },
     {
       "asset_id": "demon_a",
@@ -160,7 +296,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 7,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
     },
     {
       "asset_id": "demon_a",
@@ -169,7 +313,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 4,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
     },
     {
       "asset_id": "demon_a",
@@ -178,7 +330,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 4,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
     },
     {
       "asset_id": "demon_a",
@@ -187,7 +347,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
     },
     {
       "asset_id": "demon_a",
@@ -196,7 +364,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
     },
     {
       "asset_id": "blood_monster_a",
@@ -205,7 +381,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
     },
     {
       "asset_id": "blood_monster_a",
@@ -214,7 +398,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
     },
     {
       "asset_id": "blood_monster_a",
@@ -223,7 +415,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 4,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
     },
     {
       "asset_id": "blood_monster_a",
@@ -232,7 +432,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 4,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
     },
     {
       "asset_id": "blood_monster_a",
@@ -241,7 +449,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 6,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
     },
     {
       "asset_id": "blood_monster_a",
@@ -250,7 +466,15 @@
       "frame_width": 100,
       "frame_height": 100,
       "columns": 8,
-      "rows": 1
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
     }
   ]
 }
