@@ -67,7 +67,7 @@ class StageForGameTests(unittest.TestCase):
                     source.parent.mkdir(parents=True, exist_ok=True)
                     source.write_bytes(b"test")
             copied = stage(imported, game, dry_run=True)
-            self.assertEqual(len(copied), 16)
+            self.assertEqual(len(copied), 28)
             self.assertFalse((game / "core/src/main/assets/sprites/system").exists())
 
 
