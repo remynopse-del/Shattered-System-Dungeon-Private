@@ -13,7 +13,7 @@ Private workspace for development metadata, original project tools, approved pro
 - `docs/ASSET_PIPELINE.md` — asset licensing, intake, animation and integration rules.
 - `docs/ASSET_SHEET_AUDIT.md` — inspected source-sheet dimensions and frame counts.
 - `assets/manifest/` — source metadata and restrictions; not a dump of source asset packs.
-- `tools/sprite_import/` — configured ZIP sprite-sheet importer, example configuration, and tests.
+- `tools/sprite_import/` — configured ZIP sprite-sheet importer, complete character configuration, local staging helper, and tests.
 
 ## Asset licensing
 
