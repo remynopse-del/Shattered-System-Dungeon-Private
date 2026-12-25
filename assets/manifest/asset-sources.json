@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "project": "Shattered System Dungeon",
+  "policy": {
+    "store_original_archives": false,
+    "store_extracted_third_party_assets_without_review": false,
+    "private_repository_overrides_license": false,
+    "require_license_review_before_apk_distribution": true
+  },
+  "sources": [
+    {
+      "source_id": "freecharacters-animations",
+      "pack_title": "FreeCharacters Animations Asset Pack",
+      "pack_version": "as supplied by user",
+      "source_url": null,
+      "license_status": "reviewed-restricted",
+      "permitted_use_notes": "The supplied pack documentation permits personal/commercial use and modification, with credit appreciated. It prohibits redistribution or resale of the asset itself. Keep the original pack and extracted source files out of this repository; review the exact licence before bundling in a distributed APK.",
+      "attribution_text": "Credit appreciated; exact wording not specified in the available pack notes.",
+      "planned_assets": [
+        {"asset_id": "character_human_soldier", "display_name": "Human Soldier Sword & Shield", "asset_type": "character"},
+        {"asset_id": "character_slime", "display_name": "Monster Slime", "asset_type": "character"}
+      ]
+    },
+    {
+      "source_id": "tiny-rpg-character-pack-02",
+      "pack_title": "Tiny RPG Character Asset Pack 02",
+      "pack_version": "1.01 Free Demon_A & Blood Monster_A",
+      "source_url": "https://zerie.itch.io/tiny-rpg-character-asset-pack-02",
+      "license_status": "reviewed-restricted",
+      "permitted_use_notes": "The official listing permits personal/commercial video game use and modification, but prohibits redistribution, re-sale, or re-upload of the assets, modified or unmodified. Do not store the source files here. Review exact licence terms before APK distribution.",
+      "attribution_text": "Credit appreciated; not required according to the official listing notes available during intake.",
+      "planned_assets": [
+        {"asset_id": "character_demon_a", "display_name": "Demon_A", "asset_type": "character"},
+        {"asset_id": "character_blood_monster_a", "display_name": "Blood Monster_A", "asset_type": "character"}
+      ]
+    },
+    {
+      "source_id": "super-pixel-effects-gigapack",
+      "pack_title": "Super Pixel Effects Gigapack",
+      "pack_version": "Free Version 3.4.0",
+      "source_url": "https://untiedgames.com/files/license.txt",
+      "license_status": "reviewed-attribution-required-free-entries-only",
+      "permitted_use_notes": "The supplied guide/license notes permit in-game/app bundling for commercial and non-commercial use with attribution, and prohibit standalone pack re-upload. Import only entries explicitly marked [Free] in the supplied asset_list.txt; do not import paid-only entries.",
+      "attribution_text": "Super Pixel Effects Gigapack — Will Tice / unTied Games",
+      "playback_fps_reference": 15,
+      "planned_assets": [
+        {"asset_id": "attack_slash_001", "display_name": "Attack slash", "asset_type": "effect"},
+        {"asset_id": "attack_claw_001", "display_name": "Attack claw", "asset_type": "effect"},
+        {"asset_id": "spell_heal_001", "display_name": "Healing spell", "asset_type": "effect"},
+        {"asset_id": "spell_attack_up_001", "display_name": "Attack-up spell", "asset_type": "effect"},
+        {"asset_id": "spell_haste_001", "display_name": "Haste spell", "asset_type": "effect"},
+        {"asset_id": "spell_poison_001", "display_name": "Poison spell", "asset_type": "effect"},
+        {"asset_id": "lightning_burst_001", "display_name": "Lightning burst", "asset_type": "effect"}
+      ]
+    }
+  ]
+}
