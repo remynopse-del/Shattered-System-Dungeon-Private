@@ -1,0 +1,516 @@
+{
+  "sheets": [
+    {
+      "asset_id": "human_soldier",
+      "animation": "attack1",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Attack1-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "attack2",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Attack2-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "block",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Block-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "death",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Death-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "hurt",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Hurt-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 4,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "idle",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Idle-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "jump_fall",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Jump_Fall-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "human_soldier",
+      "animation": "walk",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield_Walk-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 49,
+        "frame_height": 34,
+        "source_anchor_x": 48,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 30
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "attack1",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Attack1-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "attack2",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Attack2-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "block",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Block-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "death",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Death-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "hurt",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Hurt-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 4,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "idle",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Idle-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "jump_fall",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Jump_Fall-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "monster_slime",
+      "animation": "walk",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime_Walk-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 26,
+        "source_anchor_x": 48,
+        "source_anchor_y": 57,
+        "anchor_x": 14,
+        "anchor_y": 21
+      }
+    },
+    {
+      "asset_id": "demon_a",
+      "animation": "attack01",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A_Attack01.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 7,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
+    },
+    {
+      "asset_id": "demon_a",
+      "animation": "attack02",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A_Attack02.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 7,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
+    },
+    {
+      "asset_id": "demon_a",
+      "animation": "death",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A_Death.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 4,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
+    },
+    {
+      "asset_id": "demon_a",
+      "animation": "hurt",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A_Hurt.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 4,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
+    },
+    {
+      "asset_id": "demon_a",
+      "animation": "idle",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A_Idle.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
+    },
+    {
+      "asset_id": "demon_a",
+      "animation": "walk",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A_Walk.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 52,
+        "frame_height": 29,
+        "source_anchor_x": 50,
+        "source_anchor_y": 58,
+        "anchor_x": 22,
+        "anchor_y": 25
+      }
+    },
+    {
+      "asset_id": "blood_monster_a",
+      "animation": "attack01",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A_Attack01.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
+    },
+    {
+      "asset_id": "blood_monster_a",
+      "animation": "attack02",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A_Attack02.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
+    },
+    {
+      "asset_id": "blood_monster_a",
+      "animation": "death",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A_Death.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 4,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
+    },
+    {
+      "asset_id": "blood_monster_a",
+      "animation": "hurt",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A_Hurt.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 4,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
+    },
+    {
+      "asset_id": "blood_monster_a",
+      "animation": "idle",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A_Idle.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 6,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
+    },
+    {
+      "asset_id": "blood_monster_a",
+      "animation": "walk",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A_Walk.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 1,
+      "normalization": {
+        "frame_width": 46,
+        "frame_height": 30,
+        "source_anchor_x": 50,
+        "source_anchor_y": 57,
+        "anchor_x": 13,
+        "anchor_y": 27
+      }
+    },
+    {
+      "asset_id": "human_soldier_reference",
+      "animation": "master_layout",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Human_Soldier_Sword_Shield/No_Shadows/Human_Soldier_Sword_Shield-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 8
+    },
+    {
+      "asset_id": "monster_slime_reference",
+      "animation": "master_layout",
+      "archive_path": "FreeCharactersAnimationsAssetPack/SpriteSheets(96x96)/Monster_Slime/No_Shadows/Monster_Slime-Sheet.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 8
+    },
+    {
+      "asset_id": "demon_a_reference",
+      "animation": "master_layout",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Demon_A/Demon_A/Demon_A.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 6
+    },
+    {
+      "asset_id": "blood_monster_a_reference",
+      "animation": "master_layout",
+      "archive_path": "Tiny RPG Character Asset Pack 02 -Free Demon_A&Blood Monster_A/Characters(100x100 split)/Blood Monster_A/Blood Monster_A/Blood Monster_A.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 8,
+      "rows": 6
+    }
+  ]
+}

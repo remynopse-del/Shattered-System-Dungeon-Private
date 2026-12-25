@@ -1,0 +1,22 @@
+{
+  "sheets": [
+    {
+      "asset_id": "character_example",
+      "animation": "idle",
+      "archive_path": "Characters/Example_Idle.png",
+      "frame_width": 100,
+      "frame_height": 100,
+      "columns": 6,
+      "rows": 1
+    },
+    {
+      "asset_id": "character_example",
+      "animation": "directions",
+      "archive_path": "Characters/Example_Directions.png",
+      "frame_width": 96,
+      "frame_height": 96,
+      "columns": 10,
+      "rows": 8
+    }
+  ]
+}

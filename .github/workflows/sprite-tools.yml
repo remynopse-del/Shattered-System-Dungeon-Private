@@ -1,0 +1,32 @@
+name: Sprite tooling tests
+
+on:
+  push:
+    branches:
+      - docs/asset-pipeline-foundation
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  sprite-tools:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow
+        run: python -m pip install --disable-pip-version-check -r tools/sprite_import/requirements.txt
+
+      - name: Run sprite tooling tests
+        working-directory: tools/sprite_import
+        run: python -m unittest discover -v -p 'test_*.py'
